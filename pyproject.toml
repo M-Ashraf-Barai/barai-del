@@ -6,6 +6,8 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "ddgs>=9.7.1",
+    "fastapi>=0.121.0",
+    "hypercorn>=0.17.3",
     "langchain>=1.0.3",
     "langchain-anthropic>=1.0.1",
     "langchain-google-genai>=3.0.1",
@@ -13,4 +15,5 @@ dependencies = [
     "langchain-openai>=1.0.2",
     "python-dotenv>=1.2.1",
     "streamlit>=1.51.0",
+    "uvicorn>=0.38.0",
 ]

@@ -1,4 +1,8 @@
-# 1
+import streamlit as st
+
+
+# A1- REMOVE STREAMLIT'S DEFAULT MENU, HEADER, AND FOOTER
+# A2- SEE PICS streamlit_1_a.jpg , streamlit_1_b.jpg , streamlit_1_c.jpg
 hide_menu_style = """
     <style>
     #MainMenu {visibility: hidden;}
@@ -7,7 +11,12 @@ hide_menu_style = """
     </style>
 """
 st.markdown(hide_menu_style, unsafe_allow_html=True)
-# 2
+
+
+
+# B1 - REMOVE STREAMLIT'S DEFAULT MENU, HEADER, AND FOOTER + ADD A CUSTOM STICKY FOOTER
+# B2- SEE PIC streamlit_2.jpg
+
 st.markdown(
     """
     <style>

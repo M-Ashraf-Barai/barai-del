@@ -6,3 +6,8 @@ langchain-openai
 streamlit
 python-dotenv
 ddgs
+
+fastapi
+uvicorn
+requests
+hypercorn
